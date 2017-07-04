@@ -10,4 +10,4 @@ Trymake is the main project which is hosted in [www.trymake.com](www.trymake.com
     For dev we will be using **sqlite3** for database.
 
 * ### Frontend ###
-    Front end is based on [**AngularJS**](https://angularjs.org)
+Front end is based on [**AngularJS**](https://angularjs.org)
