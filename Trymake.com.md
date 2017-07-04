@@ -7,7 +7,7 @@ Trymake is the main project which is hosted in [www.trymake.com](www.trymake.com
 * ### Backend ###
     As it must be obvious Trymake is based on [**Django**](https://docs.djangoproject.com/en/1.11/) framework for python.
 
-    For dev we will be using **sqlite3** for database.
+    While development we will be using **sqlite3** for database.
 
 * ### Frontend ###
 Front end is based on [**AngularJS**](https://angularjs.org)
