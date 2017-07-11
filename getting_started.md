@@ -26,11 +26,11 @@ contributing to the [**Trymake**](www.trymake.com) project.
 ## Workflow
 
 1. Create an issue
+
     Everything starts with an **issue**.
 
     Before writing even a single line of code. An issue needs to be created.
     In that the following details should be mentioned.
-
     * What are you planing to do?
     * Why must it be done?
     * How are you planing to do? A brief idea of implementation plan.
