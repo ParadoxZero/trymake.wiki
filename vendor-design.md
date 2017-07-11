@@ -1,0 +1,1 @@
+The first thing to decide the privileges available to vendors.
