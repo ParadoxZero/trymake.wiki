@@ -1,0 +1,1 @@
+This segment contains details about vendor related decisions and designs.
