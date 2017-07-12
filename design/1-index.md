@@ -6,12 +6,13 @@
 1. [Introduction](#introduction)
     1. [Frontend](#frontend)
     2. [Backend](#backend)
-2. [Frontend](2-frontend/1-contents)
-3. [Backend](3-backend/1-contents)
-    1. [Models](3-backen/2-models/1-contents)
-    2. [URLs](3-backend/3-urls)
-    3. [Views](3-backen/4-views)
-    4. [Settings](3-backen/5-settings)
+2. [Frontend](frontend/1-contents)
+3. [Backend](backend/1-contents)
+    1. [Models](backen/models/1-contents)
+    2. [URLs](backend/3-urls)
+    3. [Views](backen/4-views)
+    4. [Settings](backen/5-settings)
+4. [User and User cases](4-use-case)
 
 ## Introduction ##
 The first categorisations is **frontend** vs **backend**.
@@ -22,7 +23,7 @@ Front end comprises of three major components
 
 #### Components: ####
 
-- Django Tempates
+- Django Templates
 - CSS
 - JavaScript
 
