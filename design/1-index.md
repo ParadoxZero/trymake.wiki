@@ -12,7 +12,7 @@
     2. [URLs](backend/3-urls)
     3. [Views](backen/4-views)
     4. [Settings](backen/5-settings)
-4. [User and User cases](4-use-case)
+4. [User and User cases](./4-use-case)
 
 ## Introduction ##
 The first categorisations is **frontend** vs **backend**.
