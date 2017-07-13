@@ -86,7 +86,6 @@ to control **models**.
 
     Only possible way to change it is to increment:
     The order of different status is:
-
     1. Processing
     2. Shipped
     3. Completed
