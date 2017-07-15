@@ -1,4 +1,4 @@
-# Models #
+
 
 Models represent the structure of how data is held by the application.
 Models are used to implement the business logic. That is, we will create
