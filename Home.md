@@ -31,10 +31,9 @@ create the page within the folder `dev`.
     2. Use Jetbrains IDE ( e.g. Pycharm) with a Markdown plugin.
     3. Or any other text editor.
 
-## Contributors ##
+## Maintainers ##
 
-Trymake is maintained by
+Trymake wiki is maintained by
 
-* Lead Backend - [Sidhin S Thomas](mailto:sidhin@trymake.com)
-* Lead Frontend - [Bineeth](mailto:bineeth@trymake.com)
+* [Sidhin S Thomas](mailto:sidhin@trymake.com)
 
