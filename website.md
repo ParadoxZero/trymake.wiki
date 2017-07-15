@@ -13,7 +13,7 @@ This page describes general details about the **Trymake website**.
     * [Registration Flow](#registration-flow)
 * [Vendor](#vendor)
     * [Vendor Login](#vendor-login)
-    * [Registering New Vendor](#registering-new-vendor)
+    * [Vendor Registration](#vendor-registration)
 
 ## Customer
 ### Login Flow
