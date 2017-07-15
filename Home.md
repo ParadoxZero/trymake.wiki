@@ -8,7 +8,7 @@
     1. [Setting up development environment](getting_started#setting-up-development-environment)
     2. [Workflow Guide](getting_started#workflow)
 3. [Models](models)
-4. [Website Segments](website-segments)
+4. [Website Segments](website-segment)
 
 ## Contribute to wiki ##
 
