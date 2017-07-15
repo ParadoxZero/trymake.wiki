@@ -10,6 +10,7 @@
     1. [Setting up development environment](getting_started#setting-up-development-environment)
     2. [Workflow Guide](getting_started#workflow)
 - [Models](models)
+- [Website](website)
 - [Website Segments](website-segment)
 
 ## Contribute to wiki ##
