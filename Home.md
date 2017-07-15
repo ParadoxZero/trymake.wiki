@@ -10,7 +10,7 @@
     - [Workflow Guide](getting_started#workflow)
 - [Models](models)
 - [Website](website)
-- [Website Segments](website-segment)
+- [Website Segments](website-segments)
 
 ## Contribute to wiki ##
 
