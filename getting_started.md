@@ -8,20 +8,28 @@ contributing to the [**Trymake**](www.trymake.com) project.
 > This project is based on python 3.6
 
 1. Clone the project.
-
-    `git clone https://gitlab.com/trymake/trymake.git`
+    
+    ```
+    git clone https://gitlab.com/trymake/trymake.git
+    ```
 2. Install requirements.
 
-    `pip install -r requirements.txt`
+    ```
+    pip install -r requirements.txt
+    ```
 3. Migrate database
 
     By default for development the project uses sqlite3 for due to it's
     ease of use.
 
-    `python manage.py migrate`
+    ```
+    python manage.py migrate
+    ```
 4. Insert country data
 
-    `python manage.py insert_country_data`
+    ```
+    python manage.py insert_country_data
+    ```
 
 ## Workflow
 
