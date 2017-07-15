@@ -1,78 +1,11 @@
-# Users and Use cases
+# Website Segments
 
-Trymake has divided it's user space into three:
+Trymake is divided into 4 segments corresponding to it's [three user classes](user-classes). These are:
 
-- Customers
-- Vendors
-- Staff
-
-Each users access the site through different interface and have access
-to different features.
-
-#### Privileges
-
-Each types of users will have certain privileges regarding models.
-It can be represented using a **privilege tables**.
-
-###### Privileges and their meanings ######
-
-| Name  | Description                   |
-|------ | ----------------------------- |
-| None  | Model cannot be accessed      |
-| Read  | Model values can be read      |
-| Field | Only some field can be edited |
-| Edit  | Model values can be edited, but cannot be created or deleted |
-| Full  | Model can be created or deleted |
-
-#### Features
-
-Features are always tied to a model.
-
-That is, a feature will always be an **activity** that can be performed
-on a **Model**.
-
-> E.g. Send Email to user.
-
-We will implement the features onto the corresponding **Model**.
-
-Features will be described by
-
-- Specifying the Model
-- Specifying the activity
-- Providing the activity details
-
-For example:
->
->  **order:**
->   - Email customer:
->       Email using predefined template.... ( more details )
-
-
-## Customer
-
-TODO
-
-## Vendor
-
-Vendors are the store owners who are selling their products using,
-trymake.
-
-
-#### Privileges
-
-| Model name        | permission level  |
-| ----------------- | ----------------- |
-| Orders            | Field             |
-| Stock             | Edit              |
-| Vendor            | Edit              |
-| DeliveryOptions   | Full              |
-| ReturnPolicy      | Full              |
-
-Vendors will interact with trymake using special segment called,
-vendor panel.
-
-Vendor panel will be a interactive admin panel that will contain options
-to control **models**.
+- Core - comprises of features linked to Customer Login, account, orders etc.
+- Store - comprises of the commerce segment. Shows product list, filters, cart etc
+- Vendor Panel - Admin panel given to vendors to manage their Trymake account and sales.
+- Staff Panel - Admin panel used by staff to manage different aspects eg. complaints, orders, etc.
 
 ### Features of vendor panel
 
@@ -164,5 +97,4 @@ Hence, the vendor should be notified if any such stock item exist.
     > #Todo Build an in-app rejection and reapplication backend
 
 - A form to request stocking for an existing product.
-
 
