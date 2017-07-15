@@ -3,8 +3,8 @@
 
 ## Table of Contents ##
 
-1. [Introduction](2-introduction)
-2. [Getting Started Guide](3-getting_started)
+1. [Introduction](introduction)
+2. [Getting Started Guide](getting_started)
     1. [Setting up development environment](getting_started#setting-up-development-environment)
     2. [Workflow Guide](getting_started#workflow)
 3. [Models](models)
