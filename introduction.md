@@ -7,7 +7,7 @@ It it split into different modules functionwise.
 
 Important note is that there are majorly two different segments.
 
-- [App](#App)
+- [App](#app)
 - [Website](#website)
 
 ## App
@@ -32,7 +32,7 @@ The different apps that make up `trymake.apps` are:
 - [User Interactions](#user-interaction)
 - [Vendor](#vendor)
 
-##Website
+## Website
 
 Website is the Django app that makes up the website. The apps present in website provided views and other facilities and constitute to a website which uses `trymake.app` packages to create a functional user facing application.
 
