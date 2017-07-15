@@ -1,5 +1,3 @@
-# Getting Started #
-
 This document describes how to get started with developing and
 contributing to the [**Trymake**](www.trymake.com) project.
 
