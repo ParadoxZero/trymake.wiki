@@ -94,7 +94,7 @@ Hence, the vendor should be notified if any such stock item exist.
     It will be reviewed by staff and if it's a new product, it
     will be created else rejected.
 
-    > #Todo Build an in-app rejection and reapplication backend
+    > Todo Build an in-app rejection and reapplication backend
 
 - A form to request stocking for an existing product.
 
