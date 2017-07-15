@@ -2,15 +2,22 @@
 
 Trymake is divided into 4 segments corresponding to it's [three user classes](user-classes). These are:
 
-- Core - comprises of features linked to Customer Login, account, orders etc.
-- Store - comprises of the commerce segment. Shows product list, filters, cart etc
-- Vendor Panel - Admin panel given to vendors to manage their Trymake account and sales.
-- Staff Panel - Admin panel used by staff to manage different aspects eg. complaints, orders, etc.
+- [Core](#core) - comprises of features linked to Customer Login, account, orders etc.
+- [Store](#store) - comprises of the commerce segment. Shows product list, filters, cart etc
+- [Vendor Panel](#vendor-panel) - Admin panel given to vendors to manage their Trymake account and sales.
+- [Staff Panel](#staff-panel) - Admin panel used by staff to manage different aspects eg. complaints, orders, etc.
 
-### Features of vendor panel
+## Vendor panel
+
+Vendor panel is basically a form of admin panel. Hence the main description of vendor panel in what all features or options are supported by the panel.
+
+Each option will be represented by a label in side panel. The Labes and functions available within it are given below
+
+### Administration Options
+---
 
 #### Orders
-
+---
 - **View order:**
 
     Order can be viewed by the vendor.
@@ -30,6 +37,7 @@ Trymake is divided into 4 segments corresponding to it's [three user classes](us
     can only input the values of certain fields in email.
 
 #### Stock
+---
 
 - View Stock
 - Edit price
@@ -38,11 +46,13 @@ Trymake is divided into 4 segments corresponding to it's [three user classes](us
 - Change return policy
 
 #### Vendor
+---
 
 - View profile
 - Edit profile
 
 #### Delivery Modes
+---
 
 - **Create delivery mode**
 
@@ -76,12 +86,14 @@ Trymake is divided into 4 segments corresponding to it's [three user classes](us
 - **Delete Delivery mode**
 
 #### Return Policy
+---
 
 - Add return policy
 - Edit return policy
 - Delete return policy
 
 #### Misc
+---
 
 - In case a stock item exists which is not linked to a delivery method,
 or a return policy. **That item will not be displayed in store**.
@@ -97,4 +109,3 @@ Hence, the vendor should be notified if any such stock item exist.
     > Todo Build an in-app rejection and reapplication backend
 
 - A form to request stocking for an existing product.
-
