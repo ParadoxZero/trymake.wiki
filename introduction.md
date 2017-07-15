@@ -1,5 +1,3 @@
-# Introduction #
-
 ## About Trymake ##
 
 Trymake is based on `python-django`.  
