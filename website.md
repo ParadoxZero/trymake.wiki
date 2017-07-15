@@ -4,7 +4,7 @@ Trymake's primary interface is the website.
 
 > Even though the term **website** is being used, it is actually a **web application**.
 
-The source is kept in the module `trymake.website`. The applications found in the module constitute to [segments of website](website-segment)
+The source is kept in the module `trymake.website`. The applications found in the module constitute to [segments of website](website-segments)
 
 This page describes general details about the **Trymake website**.
 
