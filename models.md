@@ -23,13 +23,13 @@ have several dependencies.
 
 ## Table of Contents ##
 
-1. [Commons](1-commons)
-2. [Complaints](2-complaints)
-3. [Coupon](3-coupon)
-4. [Customer](4-customer)
-5. [Delivery](5-delivery)
-6. [Order Management](6-order-management)
-7. [Product](7-product)
-8. [Staff](8-staff)
-9. [User Interactions](9-user-interactions)
-10. [Vendor](10-vendor)
+1. [**Commons**](#commons)
+1. [**Complaints**](#complaints)
+1. [**Coupon**](#coupon)
+1. [**Customer**](#customer)
+1. [**Delivery**](#delivery)
+1. [**Order Management**](#order-management)
+1. [**Product**](#product)
+1. [**Support Staff**](#support-staff)
+1. [**User Interactions**](#user-interaction)
+1. [**Vendor**](#vendor)
