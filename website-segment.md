@@ -1,4 +1,4 @@
-# Website Segments
+
 
 Trymake is divided into 4 segments corresponding to it's [three user classes](user-classes). These are:
 
