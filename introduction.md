@@ -1,8 +1,5 @@
 # Introduction #
 
-This wiki is organized in a simple structure.  
-The table of contents available in [home](home), it will show all pages and in order.
-
 ## About Trymake ##
 
 Trymake is based on `python-django`.  
