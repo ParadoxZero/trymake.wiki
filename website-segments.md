@@ -45,7 +45,7 @@ Each option will be represented by a label in side panel. The Labes and function
 - Add/Edit discounted price
 - Change return policy
 
-#### Vendor
+#### Vendor Profile
 ---
 
 - View profile
