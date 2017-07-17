@@ -59,8 +59,24 @@ trymake.
 | Model name        | permission level  |
 | ----------------- | ----------------- |
 | Orders            | Field             |
-| Stock             | Edit              |
 | Vendor            | Edit              |
+| Stock             | Full              |
 | DeliveryOptions   | Full              |
 | ReturnPolicy      | Full              |
+
+
+## Staff
+
+Staff manage trymake operations that are necessary from business point of view.
+Their responsibilities and duties are to handle customers and vendors through different functions.
+
+#### List of responsibilities of Staff
+
+* Manage order
+* Keep track of delivery.
+* Manage complaints
+* Moderate and manage comments.
+* Manage Products
+* Add/Remove vendors
+* Manage Feedbacks ( order feedbacks also )
 
