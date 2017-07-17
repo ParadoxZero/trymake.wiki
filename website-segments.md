@@ -109,3 +109,12 @@ Hence, the vendor should be notified if any such stock item exist.
     > Todo Build an in-app rejection and reapplication backend
 
 - A form to request stocking for an existing product.
+
+
+## Staff Panel
+
+[Staff are users who maintain Trymake for business purposes.](user-classes#staff)
+
+> E.g. Managing complaints.
+
+The Staff Panel will be used by Staff to perform their responsibilities.
