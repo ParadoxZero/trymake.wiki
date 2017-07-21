@@ -80,3 +80,18 @@ Their responsibilities and duties are to handle customers and vendors through di
 * Add/Remove vendors
 * Manage Feedbacks ( order feedbacks also )
 
+### Privileges 
+
+Privilege available to staff is variable. The privilege of a specific **staff user** is defined when the account is created.
+
+There is an **Admin** Staff account that has the privilege to access all possible features of staff panel.
+
+The privileges provided to a staff determines the amount of controls and data available in the staff panel.
+
+> E.g. Complaints section will appear to panel only if they have read permission for it.
+
+Maximum possible privilege to staff is:
+
+#### Privileges
+
+
