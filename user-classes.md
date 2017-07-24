@@ -79,6 +79,7 @@ Their responsibilities and duties are to handle customers and vendors through di
 * Manage Products
 * Add/Remove vendors
 * Manage Feedbacks ( order feedbacks also )
+* Email customers
 
 ### Privileges 
 
