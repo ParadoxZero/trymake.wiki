@@ -6,6 +6,9 @@ Trymake's primary interface is the website.
 
 The source is kept in the module `trymake.website`. The applications found in the module constitute to [segments of website](website-segments)
 
+The modules within `trymake.website` are **Django Apps** but these will not define any models at all. These purely contain only views and helper objects e.g. `Form()`.
+
+All [models](models) are placed within `trymake.apps`.
 This page describes general details about the **Trymake website**.
 
 * [Customer](#customer)
