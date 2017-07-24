@@ -16,6 +16,10 @@ Each option will be represented by a label in side panel. The Labes and function
 ### Administration Options
 ---
 
+#### Dashboard
+
+> TODO
+
 #### Orders
 ---
 - **View order:**
@@ -35,6 +39,8 @@ Each option will be represented by a label in side panel. The Labes and function
 
     Only predefined email templates can be used. Vendor
     can only input the values of certain fields in email.
+
+> **Note:** Customer email shouldn't be visible to vendor.
 
 #### Stock
 ---
@@ -118,3 +124,75 @@ Hence, the vendor should be notified if any such stock item exist.
 > E.g. Managing complaints.
 
 The Staff Panel will be used by Staff to perform their responsibilities.
+
+### Administration Options
+
+The options that will be displayed depends on privilege level of staff.
+Each option will have different set of privileges which will be needed in order for the user to manipulate/use the option.
+
+E.g. If the staff has permission to view complaints only then can they view it. Similarly in order to Edit complaints they will need permission.
+
+The following segment lists all options of the staff panel that will be available to a user with maximum possible privilege level ( admin ).
+
+#### Dashboard
+
+> Todo
+
+#### Complaints
+
+- View set of un assigned complaints
+    - Assign user
+- View set of unresolved complaints assigned to user
+    - Filter
+    - Search
+    - Comment
+    - Close complaint
+    - Re-assign staff ( or self ) [ if available ]
+    - Request re-assign [ provide reason/comment ]
+- View resolved complaints
+    - Filter 
+    - Search
+    - Change status to unresolved
+
+#### Orders
+
+Only view orders. No power to edit.
+
+- View list of order
+    - sort
+    - filter [ by default not completed orders will be shown ]
+    - search order by order number [ not affected by filter ]
+
+- View order details and delivery status
+
+#### Comments
+
+- View recent comments
+- View flagged comments
+   - Remove flag
+   - Remove comment
+
+#### Products
+
+- Add new product
+- Edit product
+- Remove product
+
+#### Vendors
+
+- Add new vendor
+- Remove Vendor 
+- Set vendor inactive
+
+#### Feedback
+
+- View feedback list
+    - Filter
+
+#### Email customers
+
+- Select email template
+    - Input data in required places
+    - Select customer and send.
+
+
