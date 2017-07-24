@@ -4,6 +4,8 @@ Models represent the structure of how data is held by the application.
 Models are used to implement the business logic. That is, we will create
 functions which make use of models within the model itself.
 
+Models are placed in different **Django Apps** in sum module `trymake.apps`.
+
 > E.g: for a model Customer -> send_email()
 
 > Sending email directly interferes with out model `Customer` hence
