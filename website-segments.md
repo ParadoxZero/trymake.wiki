@@ -21,7 +21,7 @@ Each option will be represented by a label in side panel. The Labes and function
 > TODO
 
 #### Orders
----
+
 - **View order:**
 
     Order can be viewed by the vendor.
@@ -43,7 +43,6 @@ Each option will be represented by a label in side panel. The Labes and function
 > **Note:** Customer email shouldn't be visible to vendor.
 
 #### Stock
----
 
 - View Stock
 - Edit price
@@ -52,13 +51,11 @@ Each option will be represented by a label in side panel. The Labes and function
 - Change return policy
 
 #### Vendor Profile
----
 
 - View profile
 - Edit profile
 
 #### Delivery Modes
----
 
 - **Create delivery mode**
 
@@ -92,14 +89,12 @@ Each option will be represented by a label in side panel. The Labes and function
 - **Delete Delivery mode**
 
 #### Return Policy
----
 
 - Add return policy
 - Edit return policy
 - Delete return policy
 
 #### Misc
----
 
 - In case a stock item exists which is not linked to a delivery method,
 or a return policy. **That item will not be displayed in store**.
@@ -126,6 +121,7 @@ Hence, the vendor should be notified if any such stock item exist.
 The Staff Panel will be used by Staff to perform their responsibilities.
 
 ### Administration Options
+---
 
 The options that will be displayed depends on privilege level of staff.
 Each option will have different set of privileges which will be needed in order for the user to manipulate/use the option.
