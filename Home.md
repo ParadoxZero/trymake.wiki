@@ -27,7 +27,7 @@ create the page within the folder `dev`.
 
 ### Second method - Edit locally
 
-1. [Clone the repository](https://gitlab.com/trymake/trymake/wikis/git_access)
+1. [Clone the repository](https://github.com/ParadoxZero/trymake.wiki.git)
 2. Edit it locally using a text editor:
     1. Either use `gollum` a web based editor.
     2. Use Jetbrains IDE ( e.g. Pycharm) with a Markdown plugin.
@@ -38,4 +38,3 @@ create the page within the folder `dev`.
 Trymake wiki is maintained by
 
 * [Sidhin S Thomas](mailto:sidhin@trymake.com)
-
